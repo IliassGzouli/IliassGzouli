@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:020617,45:0f172a,100:0369a1&text=ILIASS%20GZOULI&fontSize=38&fontColor=f8fafc&fontAlignY=38&desc=CLOUD%20DATA%20ENGINEER%20%E2%80%A2%20BATCH%20%26%20STREAMING%20PIPELINES&descAlignY=64&descSize=14"/>
+<img width="100%" alt="Iliass Gzouli — Cloud Data Engineer" src="assets/banner.svg"/>
 
 <a href="https://www.linkedin.com/in/iliass-gzouli-b0615a324/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:iliassgzouli@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -234,4 +234,3 @@ I'm open to **PFE internship** opportunities and conversations about data engine
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&section=footer&color=0:0ea5e9,50:2563eb,100:7c3aed"/>
