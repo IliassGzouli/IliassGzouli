@@ -1,409 +1,183 @@
-<!-- =========================================================
-     ILIASS GZOULI — DATA ENGINEERING PROFILE
-     Compact / Futuristic Edition
-========================================================== -->
+# Dar Insight - Analyse du Marche Immobilier au Maroc
 
-<div align="center">
+## Description
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:020617,45:0f172a,100:0369a1&text=ILIASS%20GZOULI&fontSize=38&fontColor=f8fafc&fontAlignY=38&desc=DATA%20ENGINEERING%20%2F%2F%20PIPELINES%20%2F%2F%20ANALYTICS&descAlignY=64&descSize=14"/>
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&height=35&lines=Building+reliable+data+pipelines;From+raw+data+to+trusted+data;Python+%E2%80%A2+SQL+%E2%80%A2+dbt+%E2%80%A2+Airflow+%E2%80%A2+Docker"
-    alt="Typing SVG"
-  />
-</a>
-
-<br>
-
-<a href="https://github.com/IliassGzouli">
-  <img src="https://img.shields.io/badge/GitHub-IliassGzouli-161B22?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/iliass-gzouli-b0615a324/">
-  <img src="https://img.shields.io/badge/LinkedIn-Iliass%20Gzouli-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:iliassgzouli@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=IliassGzouli&label=Profile%20views&color=0284c7&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/IliassGzouli?label=Followers&style=flat-square&color=0891b2"/>
-
-</div>
+Dar Insight est un projet complet de data science applique au marche immobilier marocain.
+Il collecte automatiquement les annonces immobilieres depuis Avito.ma, les nettoie, les analyse
+et predit les prix via un modele de Machine Learning, le tout accessible via une interface Streamlit.
 
 ---
 
-## `01` / PROFILE
+## Pipeline du projet
 
-<div align="center">
-
-### Data Engineer in progress — building systems, not just scripts.
-
-I design **structured, tested and reproducible data pipelines**, from ingestion and transformation to analytics-ready datasets.
-
-`ETL / ELT` • `Data Quality` • `Analytics Engineering` • `Data Warehousing` • `Automation`
-
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-
-**⚡ INGEST**
-
-APIs  
-Files  
-Databases
-
-</td>
-
-<td align="center" width="25%">
-
-**⚙️ PROCESS**
-
-Python  
-SQL  
-Polars
-
-</td>
-
-<td align="center" width="25%">
-
-**🧪 TRUST**
-
-Validation  
-Pytest  
-dbt Tests
-
-</td>
-
-<td align="center" width="25%">
-
-**📊 SERVE**
-
-dbt  
-Warehouse  
-BI
-
-</td>
-</tr>
-</table>
+```
+Scraping → Nettoyage → Feature Engineering → EDA → Modele ML → Dashboard Streamlit
+```
 
 ---
 
-## `02` / CURRENT ENGINEERING FOCUS
+## Structure du projet
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/ETL%20%2F%20ELT-0F172A?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/Incremental%20Ingestion-0F172A?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Quality-0F172A?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/dbt%20Modeling-0F172A?style=flat-square&logo=dbt&logoColor=FF694B"/>
-<img src="https://img.shields.io/badge/Orchestration-0F172A?style=flat-square&logo=apacheairflow&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/CI%2FCD-0F172A?style=flat-square&logo=githubactions&logoColor=2088FF"/>
-
-</div>
-
----
-
-## `03` / GITHUB SIGNAL
-
-<div align="center">
-
-### Development Activity
-
-<img
-  width="40%"
-  src="https://github-stats-extended.vercel.app/api?username=IliassGzouli&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8&icon_color=22d3ee"
-/>
-
-&nbsp;&nbsp;
-
-<img
-  width="40%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=IliassGzouli&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8"
-/>
-
-<br><br>
-
-### Contribution Streak
-
-<img
-  width="52%"
-  src="https://streak-stats.demolab.com?user=IliassGzouli&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B"
-/>
-
-<br><br>
-
-### Contribution Activity
-
-<img
-  width="80%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=IliassGzouli&bg_color=0d1117&color=64748b&line=38bdf8&point=f8fafc&area=true&area_color=075985&hide_border=true&radius=6&custom_title=Contribution%20Activity"
-/>
-
-</div>
+```
+dar-insight/
+├── data/
+│   ├── raw/                        # Donnees brutes scrappees
+│   │   ├── avito_annonces_multipages.csv
+│   │   ├── avito_debug.html
+│   │   └── avito_next_data.json
+│   └── processed/                  # Donnees nettoyees et transformees
+│       └── clean_data.csv
+├── models/                         # Modeles ML sauvegardes
+│   ├── model_prix.pkl
+│   └── features.pkl
+├── notebooks/                      # Notebooks Jupyter
+│   ├── clean_avito.ipynb           # Nettoyage des donnees
+│   ├── eda.ipynb                   # Analyse exploratoire
+│   └── model.ipynb                 # Entrainement du modele
+├── src/
+│   ├── scraping/
+│   │   └── avito_scraper.py        # Scraper principal
+│   ├── cleaning/
+│   │   └── clean_avito.ipynb       # Nettoyage
+│   └── dashboard/
+│       └── app.py                  # Application Streamlit
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## `04` / ENGINEERING STACK
+## Etapes du projet
 
-<div align="center">
+### 1. Scraping
 
-### Core
+On collecte les annonces immobilieres depuis Avito.ma en exploitant le bloc JSON `__NEXT_DATA__`
+injecte par Next.js dans le HTML de la page. Cette methode est plus fiable et plus rapide que
+le parsing HTML classique.
 
-<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=94A3B8"/>
+- Source : Avito.ma - Appartements a vendre
+- Methode : extraction du JSON Next.js via requests
+- Pages scrappees : 50 pages
+- Annonces collectees : 1900 annonces brutes
 
-### Data Processing
+Chaque annonce contient :
+- Titre
+- Prix (DH)
+- Surface (m2)
+- Nombre de chambres
+- Nombre de salles de bain
+- Etage
+- Localisation
+- Vendeur et type de vendeur
+- Lien vers l'annonce
 
-<img src="https://img.shields.io/badge/Polars-111827?style=flat-square&logo=polars&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/Parquet-111827?style=flat-square&logo=apacheparquet&logoColor=38BDF8"/>
+### 2. Nettoyage des donnees
 
-### Databases & Modeling
+- Suppression des doublons
+- Correction des types de donnees
+- Suppression des valeurs manquantes
+- Suppression des valeurs aberrantes :
+  - Prix inferieur a 100 000 DH
+  - Surface inferieure a 20 m2
+  - Prix au m2 superieur a 100 000 DH
+- Resultat : 1634 annonces propres
 
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/DuckDB-111827?style=flat-square&logo=duckdb&logoColor=FACC15"/>
-<img src="https://img.shields.io/badge/dbt-111827?style=flat-square&logo=dbt&logoColor=FF694B"/>
+### 3. Feature Engineering
 
-### Orchestration & Analytics
+Creation de nouvelles variables a partir des variables existantes :
 
-<img src="https://img.shields.io/badge/Apache%20Airflow-111827?style=flat-square&logo=apacheairflow&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Metabase-111827?style=flat-square&logo=metabase&logoColor=509EE3"/>
+- `prix_par_m2` : prix divise par la surface
+- `categorie_prix` : Tres bas / Bas / Moyen / Eleve / Tres eleve
+- `categorie_surface` : Studio / Petit / Moyen / Grand / Tres grand
+- `type_etage` : Rez de chaussee / Bas / Moyen / Haut
+- `ville` : extraite depuis la colonne localisation
 
-### Engineering & Delivery
+### 4. Analyse Exploratoire (EDA)
 
-<img src="https://img.shields.io/badge/Pytest-111827?style=flat-square&logo=pytest&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF"/>
-<img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
+Visualisations produites :
+- Distribution des prix
+- Prix moyen par ville (Top 10)
+- Correlation entre surface et prix
+- Repartition par categorie de prix
+- Prix au m2 par ville (Top 10)
 
-</div>
+### 5. Modele de Machine Learning
 
----
+- Algorithme : Random Forest Regressor
+- Variables : surface, chambres, salles de bain, etage, ville
+- Entrainement : 80% des donnees
+- Test : 20% des donnees
+- Resultats :
+  - MAE : 386 849 DH
+  - R2 Score : 0.462
 
-## `05` / FEATURED PROJECTS
+### 6. Dashboard Streamlit
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🛒 E-commerce Analytics Warehouse
-
-End-to-end analytics engineering project built from raw e-commerce data.
-
-**Engineering**
-
-- Modular Python ingestion
-- Data validation
-- Bronze / Silver / Gold layers
-- Polars transformations
-- Parquet storage
-- dbt analytical models
-- DuckDB warehouse
-- Automated Python & dbt testing
-- Docker
-- GitHub Actions CI
-- Metabase dashboards
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/Polars-111827?style=flat-square&logo=polars"/>
-<img src="https://img.shields.io/badge/dbt-111827?style=flat-square&logo=dbt"/>
-<img src="https://img.shields.io/badge/DuckDB-111827?style=flat-square&logo=duckdb"/>
-<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/42-Python%20Tests-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/44-dbt%20Tasks-4F46E5?style=flat-square"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌍 Morocco Air Quality Platform
-
-Data platform for collecting and processing air-quality measurements across Moroccan cities.
-
-**Engineering**
-
-- REST API ingestion
-- Multi-city processing
-- Historical backfill
-- Incremental ingestion
-- Idempotent loading
-- PostgreSQL persistence
-- Dockerized ETL
-- GitHub Actions CI
-- Container security workflow
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/REST%20API-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql"/>
-<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/9-Moroccan%20Cities-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Incremental-Ingestion-059669?style=flat-square"/>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### ⚙️ E-commerce ETL — Airflow
-
-Modular ETL workflow with:
-
-- Extract / Transform / Load
-- Data Quality Checks
-- Structured logging
-- Apache Airflow orchestration
-- Modular Python architecture
-
-<br>
-
-<a href="https://github.com/IliassGzouli/ecommerce-etl-airflow">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=flat-square&logo=github"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌎 World Population Analytics
-
-Exploratory analytics project covering:
-
-- Data cleaning
-- Exploratory analysis
-- Population trends
-- Continent comparisons
-- Data visualization
-
-<br>
-
-<a href="https://github.com/IliassGzouli/Data_analysis_on_world_population_Dataset">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=flat-square&logo=github"/>
-</a>
-
-</td>
-
-</tr>
-</table>
+Interface web interactive avec :
+- Filtres par ville et par prix
+- Graphiques interactifs
+- Tableau des annonces filtrées
+- Telechargement du CSV filtre
+- Section de prediction de prix
 
 ---
 
-## `06` / ENGINEERING MINDSET
+## Technologies utilisees
 
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-<b>RELIABLE</b><br>
-<sub>Predictable pipelines and trusted data.</sub>
-</td>
-
-<td align="center" width="33%">
-<b>TESTABLE</b><br>
-<sub>Validation and automated quality checks.</sub>
-</td>
-
-<td align="center" width="33%">
-<b>REPRODUCIBLE</b><br>
-<sub>Consistent environments and execution.</sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-<b>MODULAR</b><br>
-<sub>Clear and maintainable components.</sub>
-</td>
-
-<td align="center">
-<b>IDEMPOTENT</b><br>
-<sub>Safe pipeline re-execution.</sub>
-</td>
-
-<td align="center">
-<b>AUTOMATED</b><br>
-<sub>Testing, CI/CD and orchestration.</sub>
-</td>
-
-</tr>
-</table>
-
-</div>
+- Python 3.12
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Streamlit
+- Requests
 
 ---
 
-## `07` / NEXT HORIZON
+## Installation
 
-<div align="center">
+```bash
+# Cloner le repo
+git clone https://github.com/ton_username/dar-insight.git
+cd dar-insight
 
-### Building toward modern cloud data platforms
+# Creer et activer le venv
+python3 -m venv venv
+source venv/bin/activate
 
-<img src="https://img.shields.io/badge/AWS-Learning-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/PySpark-Learning-111827?style=flat-square&logo=apachespark&logoColor=E25A1C"/>
-<img src="https://img.shields.io/badge/Databricks-Learning-111827?style=flat-square&logo=databricks&logoColor=FF3621"/>
-<img src="https://img.shields.io/badge/Delta%20Lake-Learning-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Terraform-Learning-111827?style=flat-square&logo=terraform&logoColor=844FBA"/>
-
-<br><br>
-
-`Cloud` → `Distributed Processing` → `Lakehouse` → `Analytics Engineering` → `Infrastructure as Code`
-
-</div>
+# Installer les dependances
+pip install -r requirements.txt
+```
 
 ---
 
-## `08` / CONNECT
+## Lancer le projet
 
-<div align="center">
+```bash
+# 1. Scraper les donnees
+python3 src/scraping/avito_scraper.py
 
-### Building better data systems, one pipeline at a time.
+# 2. Nettoyer et entrainer le modele
+# Ouvrir et executer les notebooks dans l'ordre :
+# notebooks/clean_avito.ipynb
+# notebooks/model.ipynb
 
-<a href="https://github.com/IliassGzouli">
-  <img src="https://img.shields.io/badge/GitHub-IliassGzouli-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/iliass-gzouli-b0615a324/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:iliassgzouli@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
+# 3. Lancer le dashboard
+streamlit run src/dashboard/app.py
+```
 
-<br><br>
+---
 
-<sub>`DATA ENGINEERING // PIPELINES // QUALITY // AUTOMATION`</sub>
+## Limitations et ameliorations possibles
 
-<br>
+- Le dataset est limite a 1634 annonces, plus de donnees amelioreraient le modele
+- Le modele atteint un R2 de 0.46, il peut etre ameliore avec plus de donnees et de features
+- On pourrait ajouter d'autres villes et types de biens (villas, terrains...)
+- On pourrait automatiser le scraping avec Apache Airflow
 
-<sub>Iliass Gzouli • Morocco 🇲🇦</sub>
+---
 
-</div>
+## Auteur
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&section=footer&color=0:0ea5e9,50:2563eb,100:7c3aed"/>
+Projet realise dans le cadre d'un projet d'ecole de data science.
